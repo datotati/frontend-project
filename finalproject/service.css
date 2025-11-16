@@ -1,0 +1,159 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Fonti';
+}
+
+@font-face {
+  font-family: 'Fonti';
+  src: url('fonts/alk-rounded-mtav-med-webfont.ttf');
+}
+
+body {
+  margin: 0;
+  color: #333;
+  background-color: white;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: white;
+  border-bottom: 1px solid lightgray;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.main-header .logo img {
+  height: 55px;
+  transition: transform 0.3s;
+}
+
+.main-header .logo img:hover {
+  transform: scale(1.05);
+}
+
+.main-nav {
+  display: flex;
+  gap: 25px;
+}
+
+.main-nav a {
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.main-nav a:hover {
+  color: #007BFF;
+}
+
+.alert-box {
+  text-align: center;
+  margin: 20px auto;
+  padding: 15px;
+  background-color: #d1ecf1;
+  color: #0c5460;
+  border-radius: 5px;
+  max-width: 900px;
+}
+
+.serviceinfo {
+  max-width: 900px;
+  margin: auto;
+  padding: 15px;
+}
+
+.serviceinfo table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.serviceinfo th, .serviceinfo td {
+  border: 1px solid #bbb;
+  padding: 12px;
+  transition: background-color 0.3s;
+}
+
+.serviceinfo th {
+  background-color: whitesmoke;
+  font-weight: bold;
+}
+
+.serviceinfo tbody tr:hover {
+  background-color: whitesmoke;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  
+  .main-header {
+    flex-direction: column;
+    align-items: center; 
+  }
+
+  .main-header nav,
+  .main-nav {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; 
+    align-items: center;     
+    gap: 15px;
+    width: 100%;
+    text-align: center;      
+  }
+
+  .main-header nav a,
+  .main-nav a {
+    margin: 0;
+  }
+
+  .services,
+  .portfolio-img,
+  .contact-section {
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+  }
+
+  .portfolio-item {
+    width: 80%;
+  }
+
+  .contact-section {
+    max-width: 100%;
+  }
+
+  .contact-section .contact-info {
+    width: 100%;
+    text-align: center;
+  }
+
+  .serviceinfo table,
+  .serviceinfo th,
+  .serviceinfo td {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  .footer {
+    width: 100%;
+  }
+}
+
+
